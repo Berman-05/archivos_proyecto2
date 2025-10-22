@@ -1,0 +1,40 @@
+{
+    "Archivo1": {
+        "nombre": "Archivo1",
+        "ruta_inicial": "data\\bloques\\41f01246-9656-4caf-b376-c03e99aa4bb7.json",
+        "papelera": false,
+        "tamano": 14,
+        "fechas": {
+            "creacion": "2025-10-21 22:19:57",
+            "modificacion": null,
+            "eliminacion": null
+        },
+        "owner": "Bernardo",
+        "permisos": {
+            "lectura": [
+                "Bernardo"
+            ],
+            "escritura": [
+                "Bernardo"
+            ]
+        }
+    },
+    "Archivo2": {
+        "nombre": "Archivo2",
+        "ruta_inicial": "data\\bloques\\bd4aa258-0c0c-45ae-afca-336a13582d51.json",
+        "papelera": false,
+        "tamano": 12,
+        "fechas": {
+            "creacion": "2025-10-21 22:20:08",
+            "modificacion": "2025-10-21 22:22:23",
+            "eliminacion": null
+        },
+        "owner": "Bernardo",
+        "permisos": {
+            "lectura": [
+                "Bernardo"
+            ],
+            "escritura": []
+        }
+    }
+}

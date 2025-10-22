@@ -1,0 +1,14 @@
+{
+    "admin": {
+        "password": "1234",
+        "rol": "admin"
+    },
+    "usuario": {
+        "password": "abcd",
+        "rol": "user"
+    },
+    "Bernardo": {
+        "password": "1234",
+        "rol": "user"
+    }
+}
